@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МедЦаг — Эмчийн цаг захиалга</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="./">МедЦаг</a>
+    <nav aria-label="Үндсэн цэс">
+      <a href="#results">Шинжилгээний хариу</a>
+      <a href="#branches">Салбарын мэдээлэл</a>
+      <a href="#booking">Эмчийн цаг авах</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Эмчийн цагаа гэрээсээ аваарай</h1>
+      <p>Эмчийн төрлөө сонгоод, чөлөөтэй цагаа сонгож, бүртгэлээ баталгаажуулна.</p>
+      <div class="quick">
+        <a class="card" href="#results"><span class="ico">🧪</span><strong>Шинжилгээний хариу</strong><small>Регистр, кодоор харах</small></a>
+        <a class="card" href="#branches"><span class="ico">📍</span><strong>Салбарын мэдээлэл</strong><small>Хаяг, утас, ажиллах цаг</small></a>
+        <a class="card main" href="#booking"><span class="ico">🗓️</span><strong>Эмчийн цаг авах</strong><small>3 алхамд бүртгүүлэх</small></a>
+      </div>
+    </section>
+
+    <section id="results" class="view" hidden>
+      <h2>Шинжилгээний хариу</h2>
+      <form id="resultForm" class="form">
+        <label>Регистрийн дугаар <input name="regno" required pattern="[А-ЯӨҮЁа-яөүё]{2}[0-9]{8}" placeholder="УБ12345678"></label>
+        <label>Шинжилгээний код <input name="code" required minlength="4"></label>
+        <button class="btn">Хариу харах</button>
+      </form>
+      <p id="resultMsg" role="status"></p>
+    </section>
+
+    <section id="branches" class="view" hidden>
+      <h2>Салбарын мэдээлэл</h2>
+      <p>Салбар дээр дарахад Google Maps нээгдэнэ.</p>
+      <div id="branchList" class="grid"></div>
+    </section>
+
+    <section id="booking" class="view" hidden>
+      <h2>Эмчийн цаг авах</h2>
+
+      <article id="step1">
+        <h3>1. Эмчийн төрлөө сонгоно уу</h3>
+        <div id="typeList" class="grid"></div>
+      </article>
+
+      <article id="step2" hidden>
+        <h3>2. Эмчээ сонгоно уу</h3>
+        <div id="doctorList" class="grid"></div>
+      </article>
+
+      <article id="step3" hidden>
+        <h3>3. Өдөр, цагаа сонгоно уу</h3>
+        <div id="dayList" class="chips" aria-label="Өдрүүд"></div>
+        <div id="slotList" class="chips" aria-label="Цагууд"></div>
+      </article>
+
+      <form id="bookForm" class="form" hidden>
+        <h3>Бүртгэл баталгаажуулах</h3>
+        <p id="summary" class="summary"></p>
+        <label>Овог, нэр <input name="name" required></label>
+        <label>Регистрийн дугаар <input name="regno" required maxlength="10" pattern="[А-ЯӨҮЁа-яөүё]{2}[0-9]{8}" placeholder="УБ12345678" title="2 кирилл үсэг + 8 тоо"></label>
+        <label>Утасны дугаар <input name="phone" type="tel" required pattern="[0-9]{8}" placeholder="99112233"></label>
+        <label>Зовиур, тайлбар <textarea name="note" rows="3"></textarea></label>
+        <button class="btn">Цаг баталгаажуулах</button>
+      </form>
+      <p id="msg" role="status"></p>
+    </section>
+  </main>
+
+  <footer><small>© 2026 МедЦаг эмнэлэг</small></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

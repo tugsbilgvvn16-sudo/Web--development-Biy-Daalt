@@ -1,0 +1,18 @@
+{
+  "types": [
+    {"id":"internal","name":"Дотор өвчин","icon":"🩺","desc":"Ходоод, элэг, ерөнхий үзлэг"},
+    {"id":"cardio","name":"Зүрх судас","icon":"❤️","desc":"Даралт, зүрхний өвчин"},
+    {"id":"neuro","name":"Мэдрэл","icon":"🧠","desc":"Толгой өвдөх, нуруу, мэдрэл"},
+    {"id":"pediatric","name":"Хүүхдийн өвчин","icon":"🧸","desc":"Хүүхдийн үзлэг, томуу, ханиад"}
+  ],
+  "doctors": [
+    {"id":"1","type":"internal","name":"Д. Болормаа","title":"Дотрын эмч","room":"101","start":9,"end":17},
+    {"id":"2","type":"internal","name":"Б. Ганбат","title":"Дотрын эмч","room":"102","start":10,"end":18},
+    {"id":"3","type":"cardio","name":"С. Энхтуяа","title":"Зүрхний эмч","room":"201","start":9,"end":16},
+    {"id":"4","type":"cardio","name":"Ц. Бат-Эрдэнэ","title":"Зүрхний эмч","room":"202","start":10,"end":17},
+    {"id":"5","type":"neuro","name":"Н. Оюунчимэг","title":"Мэдрэлийн эмч","room":"301","start":9,"end":17},
+    {"id":"6","type":"neuro","name":"Г. Түвшинбаяр","title":"Мэдрэлийн эмч","room":"302","start":10,"end":18},
+    {"id":"7","type":"pediatric","name":"Э. Сарангэрэл","title":"Хүүхдийн эмч","room":"401","start":9,"end":17},
+    {"id":"8","type":"pediatric","name":"П. Мөнхзул","title":"Хүүхдийн эмч","room":"402","start":9,"end":16}
+  ]
+}
